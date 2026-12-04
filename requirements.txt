@@ -1,3 +1,9 @@
 streamlit
 pandas
+numpy
+scipy
+statsmodels
 plotly
+fastapi
+uvicorn
+requests
